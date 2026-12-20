@@ -1,0 +1,12 @@
+# 26 Apartments for Rent in ZIP 98467 (University Place area) Under $1,800
+
+> Apartments for Rent in ZIP 98467 (University Place area) Under $1,800: 26 listings, from $1,301. Median $1,573/mo. Prices in USD per month. Figures from…
+
+## Highlights
+
+1. How many apartments for rent in ZIP 98467 (University Place area) under $1,800 are there? 26 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of apartments for rent in ZIP 98467 (University Place area) under $1,800? There are 26 apartments for rent in ZIP 98467 (University Place area) under $1,800 today. The median rent is $1,573 per month; 8 in 10 are between $1,353 and $1,758.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/university-place-wa/98467/under-1800](https://www.aptologia.com/us/rent/university-place-wa/98467/under-1800)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
